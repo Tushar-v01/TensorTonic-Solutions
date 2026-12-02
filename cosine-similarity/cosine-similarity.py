@@ -5,8 +5,8 @@ def cosine_similarity(a: list, b: list) -> float:
     Returns the cosine similarity as a Python float.
     """
     # Write code here
-    arr_a=np.array(a,dtype=float)
-    arr_b=np.array(b,dtype=float)
+    arr_a=np.array(a)
+    arr_b=np.array(b)
 
     dot=np.dot(a,b)
 
